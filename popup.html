@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 265px;
+      padding: 14px;
+      font-family: system-ui, sans-serif;
+      background: #18181b;
+      color: #f4f4f5;
+      margin: 0;
+    }
+    .card {
+      background: #27272a;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    h3 {
+      margin: 0;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #a1a1aa;
+    }
+    select {
+      background: #3f3f46;
+      color: #f4f4f5;
+      border: none;
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    #weather-temp {
+      font-size: 24px;
+      font-weight: bold;
+      margin: 0;
+    }
+    #weather-desc, #weather-extra {
+      font-size: 12px;
+      color: #d4d4d8;
+      margin: 4px 0 0 0;
+    }
+    .swatches {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .swatch {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid #52525b;
+      cursor: pointer;
+      padding: 0;
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    input[type="color"] {
+      width: 42px;
+      height: 32px;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+    button.action {
+      flex: 1;
+      padding: 8px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 12px;
+    }
+    #applyBtn {
+      background: #3b82f6;
+      color: white;
+    }
+    #resetBtn {
+      background: #3f3f46;
+      color: #e4e4e7;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="card-header">
+      <h3>Local Weather</h3>
+      <select id="unitSelect">
+        <option value="celsius">°C</option>
+        <option value="fahrenheit">°F</option>
+      </select>
+    </div>
+    <p id="weather-temp">Loading...</p>
+    <p id="weather-desc">Getting location...</p>
+    <p id="weather-extra"></p>
+  </div>
+
+  <div class="card">
+    <h3>Deep Page Tint</h3>
+    <div class="swatches">
+      <button class="swatch" data-color="#fef08a" style="background:#fef08a;" title="Warm Cream"></button>
+      <button class="swatch" data-color="#e2e8f0" style="background:#e2e8f0;" title="Soft Slate"></button>
+      <button class="swatch" data-color="#dcfce7" style="background:#dcfce7;" title="Mint Tint"></button>
+      <button class="swatch" data-color="#1e293b" style="background:#1e293b;" title="Dark Slate"></button>
+    </div>
+    <div class="controls">
+      <input type="color" id="colorPicker" value="#fef08a">
+      <button class="action" id="applyBtn">Apply</button>
+      <button class="action" id="resetBtn">Reset</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
